@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1b69"/>
+      <stop offset="50%" style="stop-color:#7b2d8e"/>
+      <stop offset="100%" style="stop-color:#d946ef"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized S icon -->
+  <path d="M25 8 L45 8 L45 18 L35 18 L35 28 L45 28 L45 48 L15 48 L15 38 L25 38 L25 28 L15 28 L15 8 Z" fill="url(#logoGrad)"/>
+  <path d="M20 13 L40 13 L40 23 L30 23 L30 33 L40 33 L40 43 L20 43 L20 33 L30 33 L30 23 L20 23 Z" fill="#1a1035" opacity="0.3"/>
+  <!-- stingg text -->
+  <text x="55" y="40" font-family="Arial, sans-serif" font-weight="900" font-size="36" fill="#1a1035" letter-spacing="-1">stingg</text>
+</svg>
